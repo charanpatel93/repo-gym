@@ -19,7 +19,7 @@ function UpdateProfile() {
         lastref.current.value = details.lastname;
         emailref.current.value = details.email;
         ageref.current.value = details.age;
-        setelement(`http://localhost:9696/Profilepics/${details.profile}`)
+        setelement(`/Profilepics/${details.profile}`)
       },[])
       let updatingData =async () => {
         let Dataa=new FormData();
@@ -35,7 +35,7 @@ function UpdateProfile() {
         method:"PATCH",
         body:Dataa
       }
-     let jSONData= await fetch("http://localhost:9696/update",sendingreq)
+     let jSONData= await fetch("/update",sendingreq)
      let JSOData =await jSONData.json()
      console.log(JSOData);
      alert(JSOData.msg);

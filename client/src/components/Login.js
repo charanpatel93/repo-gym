@@ -20,7 +20,7 @@ function Login() {
         body:dataaa
     }
 
-   let JSONData= await fetch("http://localhost:9696/validate",reqoption)
+   let JSONData= await fetch("/validate",reqoption)
    let JSOData=await JSONData.json()
    console.log(JSOData);
   alert(JSOData.msg);
@@ -39,7 +39,7 @@ dispatch({type:"login",data:JSOData.data});
         body:dataaa
     }
 
-   let JSONData= await fetch("http://localhost:9696/login",reqoption)
+   let JSONData= await fetch("/login",reqoption)
    let JSOData=await JSONData.json()
    console.log(JSOData);
   alert(JSOData.msg);

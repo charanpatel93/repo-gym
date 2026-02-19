@@ -25,7 +25,7 @@ function Signup() {
     method:"post",
     body:Dataa
   }
- let jSONData= await fetch("http://localhost:9696/signup",sendingreq)
+ let jSONData= await fetch("/signup",sendingreq)
  let JSOData =await jSONData.json()
  console.log(JSOData);
  alert(JSOData.msg);
