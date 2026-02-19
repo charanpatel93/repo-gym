@@ -1,0 +1,768 @@
+.App {
+  text-align: center;
+}
+.profilephoto{
+  width: 150px;
+  border:2px solid black;
+}
+/* topnavigation */
+.salaar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 4rem;
+  background-color: #1a1a1a; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: 'Inter', sans-serif;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.charangymm {
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand {
+  color: #ffcc00; 
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+
+.nav-center {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 5px 0;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #ffcc00;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffcc00;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-right .logout {
+  background-color: transparent;
+  border: 2px solid #ff4d4d; 
+  color: #ff4d4d;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-right .logout:hover {
+  background-color: #ff4d4d;
+  color: white;
+  box-shadow: 0 0 15px rgba(255, 77, 77, 0.4);
+}
+
+.nav-right .logout::after {
+  display: none; 
+}
+
+@media (max-width: 768px) {
+  .salaar {
+    padding: 1rem 1.5rem;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .nav-center {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* totalbody==========> */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  /* background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* login =========>*/
+.login-formm {
+  background: #111;
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+}
+
+
+.login-title {
+  color: #00ff99;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  color: #ccc;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: #222;
+  color: #fff;
+}
+
+.input-group input::placeholder {
+  color: #a18e8e;
+}
+
+.input-group input:focus {
+  border: 1px solid #00ff99;
+}
+
+
+input[type="file"] {
+  margin-top: 6px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  margin: 18px 0;
+}
+
+.profilephoto {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00ff99;
+  box-shadow: 0 0 20px rgba(0, 255, 153, 0.5);
+  background-color: #222;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profilephoto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 255, 153, 0.8);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #00ff99;
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #00cc7a;
+  transform: translateY(-2px);
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+}
+
+.login-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 22px;
+  text-decoration: none;
+  color: #00ff99;
+  border: 2px solid #00ff99;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-link:hover {
+  background-color: #00ff99;
+  color: #000;
+  box-shadow: 0 0 15px rgba(0, 255, 153, 0.6);
+  transform: translateY(-2px);
+}
+
+
+@media (max-width: 480px) {
+  .login-formm {
+    padding: 25px 20px;
+  }
+
+  .login-title {
+    font-size: 22px;
+  }
+
+  .profilephoto {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+
+/* signup ==========>*/
+.edit-profile-page {
+  min-height: 100vh;
+  padding-top: 90px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+
+.edit-profile-form {
+  background: #111;
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 14px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.7);
+}
+
+
+.edit-title {
+  text-align: center;
+  color: #00ff99;
+  margin-bottom: 25px;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  color: #ccc;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #222;
+  color: #fff;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  border: 1px solid #00ff99;
+}
+
+
+input[readonly] {
+  background: #1a1a1a;
+  color: #888;
+  cursor: not-allowed;
+}
+.profile-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.profilephoto {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00ff99;
+  box-shadow: 0 0 20px rgba(0, 255, 153, 0.5);
+}
+.save-btn {
+  width: 100%;
+  padding: 12px;
+  background: #00ff99;
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #00cc7a;
+  transform: translateY(-2px);
+}
+
+.save-btn:active {
+  transform: scale(0.98);
+}
+@media (max-width: 480px) {
+  .edit-profile-form {
+    padding: 25px 20px;
+  }
+
+  .profilephoto {
+    width: 110px;
+    height: 110px;
+  }
+}
+.charan-rail {
+  display: flex;         
+  align-items: center;    
+  gap: 10px;              
+}
+
+.charangym {
+  width: 80px;
+  height: auto;
+}
+
+.charan {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.charangymm {
+  width: 120px;
+  height: auto;
+}
+
+
+/* updateprofile */
+
+/* ===== ROOT ===== */
+.up-root {
+  min-height: 100vh;
+  background: linear-gradient(145deg, #0f0f0f, #151515);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 16px 30px;
+  box-sizing: border-box;
+}
+
+/* ===== FORM CARD ===== */
+.up-form {
+  width: 100%;
+  max-width: 420px;
+  background: #1a1a1a;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(255, 0, 0, 0.25);
+  box-sizing: border-box;
+}
+
+/* ===== TITLE ===== */
+.up-title {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 24px;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+/* ===== FORM FIELD ===== */
+.up-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.up-label {
+  color: #bdbdbd;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+/* ===== INPUTS ===== */
+.up-input {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.up-input:focus {
+  outline: none;
+  border-color: #ff2e2e;
+}
+
+.up-readonly {
+  background: #222;
+  cursor: not-allowed;
+}
+
+/* ===== FILE INPUT ===== */
+.up-file {
+  font-size: 13px;
+  color: #bbb;
+}
+
+/* ===== PROFILE PREVIEW ===== */
+.up-preview-box {
+  display: flex;
+  justify-content: center;
+  margin: 18px 0;
+}
+
+.up-preview-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff2e2e;
+}
+
+/* ===== SAVE BUTTON ===== */
+.up-save-btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #ff2e2e, #e60000);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.up-save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 46, 46, 0.4);
+}
+
+@media (max-width: 768px) {
+  .up-root {
+    padding-top: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .up-form {
+    padding: 20px;
+  }
+
+  .up-title {
+    font-size: 18px;
+  }
+
+  .up-preview-img {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+
+/* its calories checker  */
+
+
+.calories {
+  display: flex;
+  gap: 105px; 
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.calories > div {
+  flex: 1;
+  min-width: 300px;
+  max-width: 380px;
+  background: linear-gradient(
+    145deg,
+    rgba(3, 3, 65, 0.9),
+    rgba(20, 20, 40, 0.9)
+  );
+  backdrop-filter: blur(10px);
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.calories > div:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+
+.calories h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ccc;
+}
+
+.calories input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.calories input::placeholder {
+  color: #bdbdbd;
+}
+
+.calories input:focus {
+  border-color: #ff9800;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.calories button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: #1e1e2f;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.calories button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(255, 152, 0, 0.4);
+}
+
+.calories h3:last-child {
+  margin-top: 16px;
+  font-size: 16px;
+  text-align: center;
+  color: #4caf50;
+}
+
+.workout-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.workout-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.workout-list li:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.workout-list li span:first-child {
+  font-weight: 600;
+  color: #ff9800;
+}
+
+.workout-list .rest {
+  background: rgba(76, 175, 80, 0.15);
+}
+
+.workout-list .rest span:last-child {
+  color: #81c784;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .calories {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .calories > div {
+    max-width: 100%;
+  }
+}
+
+.comeback{
+  color: #ff4d4d;
+}
+
+/* exercises==============> */
+.workout-box {
+  width: 320px;
+  background: linear-gradient(
+    145deg,
+    rgba(3, 3, 65, 0.9),
+    rgba(20, 20, 40, 0.9)
+  );
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.workout-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+
+.workout-icon {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+
+.workout-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff9800;
+  margin-bottom: 12px;
+}
+
+
+.workout-desc {
+  font-size: 14px;
+  color: #dcdcdc;
+  line-height: 1.6;
+  text-align: center;
+}
+.workout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+@media (max-width: 1024px) {
+  .workout-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .workout-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+.sheduleres{
+  width: 150px;
+  border-radius: 10px;
+}
+
+/* dites======> */
+/* ===== Diet Grid ===== */
+.diet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+/* ===== Diet Card ===== */
+.diet-card {
+  background: linear-gradient(
+    145deg,
+    rgba(3, 3, 65, 0.9),
+    rgba(20, 20, 40, 0.9)
+  );
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.diet-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ===== Icon ===== */
+.diet-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+/* ===== Title ===== */
+.diet-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff9800;
+  margin-bottom: 10px;
+}
+
+/* ===== Description ===== */
+.diet-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #dcdcdc;
+}
